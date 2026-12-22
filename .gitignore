@@ -1,0 +1,16 @@
+bin/
+dev/
+logs/
+log/
+cmake-build-*/
+*.apk
+*.keystore
+*.jks
+*.p12
+*.jsonl
+tmp/
+/dist/
+/stage/
+*.exe
+__pycache__/
+/.go/
